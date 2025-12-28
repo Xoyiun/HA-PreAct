@@ -1,0 +1,12 @@
+services:
+  ha_java_agent:
+    build: .
+    container_name: ha_java_agent
+    stdin_open: true
+    tty: true
+    networks:
+      - ha_net
+
+networks:
+  ha_net:
+    external: true
